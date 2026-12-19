@@ -1,0 +1,3 @@
+plant PEASHOOTER: cost 100->100, recharge 7.5s->14.8s
+plant SUNFLOWER: cost 50->75, recharge 7.5s->10.0s
+plant CHERRY_BOMB: cost 150->175, recharge 50.0s->35.8s
